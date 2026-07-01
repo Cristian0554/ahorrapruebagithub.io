@@ -1,0 +1,75 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, sans-serif; }
+body, html { height: 100%; background-color: #f8fafc; color: #1e293b; }
+.contenedor_dashboard { display: table; width: 100%; height: 100%; table-layout: fixed; }
+.barra_lateral, .contenido_dashboard { display: table-cell; vertical-align: top; height: 100%; }
+.cabecera_movil_verde, .seccion_intermedia_flexible { display: none; }
+
+.barra_lateral { width: 260px; background-color: #111c24; padding: 24px 16px; position: relative; }
+.logotipo_contenedor { display: flex; align-items: center; margin-bottom: 32px; }
+.icono_alcancia { background-color: #2d6a4f; color: #ffffff; padding: 8px; border-radius: 8px; }
+.texto_logo_bloque { padding-left: 12px; }
+.marca_nombre { display: block; font-size: 18px; font-weight: 700; color: #ffffff; }
+.marca_plan { display: block; font-size: 11px; color: #52b788; font-weight: 600; }
+.usuario_perfil_tarjeta { display: flex; align-items: center; background-color: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.08); padding: 12px; border-radius: 12px; margin-bottom: 32px; }
+.usuario_avatar { width: 36px; height: 36px; background-color: #2d6a4f; color: #ffffff; border-radius: 50%; text-align: center; line-height: 36px; font-weight: 700; font-size: 14px; }
+.usuario_info { padding-left: 10px; }
+.usuario_nombre { display: block; font-size: 13px; font-weight: 600; color: #ffffff; }
+.usuario_correo { display: block; font-size: 11px; color: #64748b; }
+.menu_seccion_titulo { display: block; font-size: 11px; font-weight: 700; color: #475569; margin-bottom: 12px; padding-left: 10px; }
+.opcion_menu { display: block; color: #94a3b8; text-decoration: none; font-size: 14px; font-weight: 500; padding: 12px 14px; border-radius: 10px; margin-bottom: 6px; transition: all 0.2s ease; }
+.opcion_menu:hover { color: #ffffff; background-color: rgba(255, 255, 255, 0.03); }
+.opcion_menu.activa { background-color: #2d6a4f; color: #ffffff; font-weight: 600; }
+.menu_inferior { position: absolute; bottom: 24px; left: 16px; right: 16px; }
+
+.contenido_dashboard { padding: 32px; background-color: #f8fafc; }
+.cabecera_escritorio { display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; }
+.saludo_titulo { font-size: 24px; font-weight: 700; color: #0f172a; }
+.saludo_fecha { font-size: 13px; color: #64748b; }
+.acciones_cabecera { display: flex; align-items: center; gap: 12px; }
+.buscador_contenedor input { padding: 8px 12px; border: 1px solid #e2e8f0; border-radius: 10px; outline: none; font-size: 13px; }
+.boton_accion_cabecera { background-color: #ffffff; border: 1px solid #e2e8f0; padding: 8px 12px; border-radius: 10px; cursor: pointer; }
+.usuario_avatar_minimo { width: 36px; height: 36px; background-color: #2d6a4f; color: #ffffff; border-radius: 50%; text-align: center; line-height: 36px; font-size: 12px; font-weight: 600; }
+
+.fila_resumen_tarjetas { display: flex; gap: 16px; margin-bottom: 24px; }
+.tarjeta_metrica { flex: 1; background-color: #ffffff; border: 1px solid #e2e8f0; padding: 20px; border-radius: 16px; }
+.metrica_etiqueta { font-size: 13px; color: #64748b; display: block; margin-bottom: 6px; }
+.metrica_valor { font-size: 24px; font-weight: 700; color: #0f172a; }
+
+.tarjeta_panel_interno { background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; max-width: 500px; }
+.panel_titulo_interno { font-size: 16px; font-weight: 700; margin-bottom: 20px; }
+.meta_progreso_contenedor { margin-bottom: 16px; }
+.meta_datos_texto { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.barra_progreso_fondo { width: 100%; height: 8px; background-color: #f1f5f9; border-radius: 20px; overflow: hidden; }
+.barra_progreso_lleno { height: 100%; width: 0%; border-radius: 20px; transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+.color_meta_azul { background-color: #3b82f6; }
+.color_meta_verde { background-color: #10b981; }
+
+@media (max-width: 768px) {
+    .barra_lateral, .cabecera_escritorio, .fila_resumen_tarjetas { display: none !important; }
+    .contenedor_dashboard { display: block; }
+    .contenido_dashboard { padding: 0 0 40px 0; }
+    .cabecera_movil_verde { display: block; background: linear-gradient(180deg, #0b663e 0%, #044328 100%); padding: 40px 24px 30px 24px; color: #ffffff; border-bottom-left-radius: 28px; border-bottom-right-radius: 28px; margin-bottom: 24px; }
+    .movil_usuario_cabecera { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .movil_saludo_texto { font-size: 14px; opacity: 0.8; }
+    .movil_usuario_titulo { font-size: 22px; font-weight: 700; }
+    .movil_iconos_grupo { display: flex; align-items: center; gap: 12px; }
+    .movil_boton_notificacion { background-color: rgba(255, 255, 255, 0.1); border: none; padding: 8px; border-radius: 50%; color: #ffffff; }
+    .movil_avatar_circulo { width: 36px; height: 36px; background-color: #0284c7; border-radius: 50%; text-align: center; line-height: 36px; font-size: 12px; font-weight: 700; }
+    .movil_tarjeta_balance { background-color: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 20px; padding: 20px; backdrop-filter: blur(10px); }
+    .movil_balance_etiqueta { font-size: 11px; letter-spacing: 1px; opacity: 0.8; display: block; margin-bottom: 4px; }
+    .movil_balance_monto { font-size: 32px; font-weight: 700; margin-bottom: 16px; }
+    .movil_balance_detalles { display: flex; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 12px; font-size: 13px; }
+    .punto_verde_mini { color: #4ade80; margin-right: 4px; }
+    .punto_rojo_mini { color: #f87171; margin-right: 4px; }
+    .seccion_intermedia_flexible { display: block; padding: 0 24px; }
+    .tarjeta_progreso_general { background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 20px; padding: 20px; margin-bottom: 24px; }
+    .progreso_cabecera_info { display: flex; justify-content: space-between; font-size: 11px; font-weight: 700; color: #64748b; margin-bottom: 10px; }
+    .progreso_porcentaje_resumen { color: #10b981; }
+    .barra_progreso_lleno { background-color: #10b981; }
+    .progreso_valores_pies { display: flex; justify-content: space-between; font-size: 12px; color: #64748b; margin-top: 10px; font-weight: 500; }
+    .movil_grid_botones { display: flex; gap: 12px; margin-top: 12px; margin-bottom: 24px; }
+    .seccion_subtitulo_movil { font-size: 11px; font-weight: 700; color: #64748b; }
+    .btn_accion_rapida { flex: 1; background-color: #ffffff; border: 1px solid #e2e8f0; padding: 14px; border-radius: 16px; font-size: 13px; font-weight: 600; color: #1e293b; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+    .seccion_metas_graficos { padding: 0 24px; }
+    .tarjeta_panel_interno { max-width: 100%; }
+}

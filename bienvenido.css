@@ -1,0 +1,75 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, sans-serif; }
+body, html { height: 100%; background-color: #f8fafc; color: #1e293b; overflow: hidden; }
+.contenedor_principal { display: table; width: 100%; height: 100%; table-layout: fixed; }
+.panel_izquierdo, .panel_derecho { display: table-cell; vertical-align: middle; height: 100%; }
+.contenido_movil { display: none; }
+
+/* PANEL PC */
+.panel_izquierdo { width: 58%; background: linear-gradient(135deg, #1b4332 0%, #081c15 100%); position: relative; overflow: hidden; color: #ffffff; padding: 60px 80px; }
+.decoracion_fondo_1 { position: absolute; width: 500px; height: 500px; background: radial-gradient(circle, rgba(45,106,79,0.2) 0%, rgba(0,0,0,0) 70%); top: -150px; right: -100px; border-radius: 50%; }
+.decoracion_fondo_2 { position: absolute; width: 400px; height: 400px; background: radial-gradient(circle, rgba(45,106,79,0.15) 0%, rgba(0,0,0,0) 70%); bottom: -100px; left: -100px; border-radius: 50%; }
+.contenido_marketing { position: relative; z-index: 10; max-width: 640px; margin: 0 auto; }
+.mini_logo_contenedor { margin-bottom: 50px; }
+.mini_logo_contenedor svg { vertical-align: middle; margin-right: 10px; display: inline-block; background-color: #2d6a4f; color: #b7e4c7; padding: 6px; border-radius: 8px; }
+.mini_logo_texto { font-weight: 700; font-size: 22px; display: inline-block; vertical-align: middle; }
+.titulo_principal { font-size: 52px; font-weight: 700; line-height: 1.1; margin-bottom: 24px; letter-spacing: -1px; }
+.resaltado_verde { color: #52b788; }
+.descripcion_principal { font-size: 16px; line-height: 1.6; color: #95d5b2; margin-bottom: 60px; max-width: 460px; }
+.fila_tarjetas { display: table; width: 100%; table-layout: fixed; border-spacing: 16px 0; margin-left: -16px; margin-right: -16px; }
+.tarjeta_caracteristica { display: table-cell; background-color: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 20px; vertical-align: top; }
+.icono_tarjeta { width: 36px; height: 36px; border-radius: 10px; font-size: 18px; text-align: center; line-height: 36px; margin-bottom: 12px; }
+.color_rosa { background-color: rgba(244, 63, 94, 0.12); }
+.color_azul { background-color: rgba(59, 130, 246, 0.12); }
+.color_amarillo { background-color: rgba(234, 179, 8, 0.12); }
+.titulo_tarjeta { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+.texto_tarjeta { font-size: 12px; color: #b7e4c7; line-height: 1.4; opacity: 0.8; }
+
+/* PANEL DERECHO */
+.panel_derecho { width: 42%; background-color: #f8f9fa; padding: 60px; }
+.contenido_formulario { max-width: 380px; margin: 0 auto; }
+.titulo_bienvenida { font-size: 32px; font-weight: 700; color: #1a1a1a; margin-bottom: 8px; }
+.subtitulo_formulario { font-size: 14px; color: #666666; margin-bottom: 36px; }
+.boton_primario, .boton_secundario { width: 100%; display: block; padding: 14px; font-size: 15px; font-weight: 600; border-radius: 10px; cursor: pointer; text-align: center; transition: all 0.2s ease-in-out; margin-bottom: 14px; }
+.boton_primario { background-color: #2d6a4f; color: #ffffff; border: none; }
+.boton_primario:hover { background-color: #1b4332; }
+.boton_secundario { background-color: #f8f9fa; color: #2d6a4f; border: 1px solid #2d6a4f; }
+.boton_secundario:hover { background-color: #edf4f0; }
+.divisor_contenedor { text-align: center; position: relative; margin: 28px 0; }
+.divisor_contenedor::before { content: ""; position: absolute; top: 50%; left: 0; width: 100%; height: 1px; background-color: #e5e5e5; z-index: 1; }
+.divisor_texto { background-color: #f8f9fa; padding: 0 12px; font-size: 12px; color: #7c7c7c; position: relative; z-index: 2; }
+.grupo_botones_sociales { display: table; width: 100%; border-spacing: 12px 0; margin-left: -6px; margin-right: -6px; margin-bottom: 48px; }
+.boton_social { display: table-cell; width: 50%; background-color: #ffffff; border: 1px solid #e5e5e5; border-radius: 10px; padding: 12px; font-size: 14px; font-weight: 600; color: #1a1a1a; text-align: center; cursor: pointer; }
+.boton_social:hover { background-color: #f1f3f5; }
+.texto_legal { font-size: 11px; color: #7c7c7c; text-align: center; line-height: 1.6; }
+.texto_legal a { color: #2d6a4f; text-decoration: none; font-weight: 600; }
+.texto_legal a:hover { text-decoration: underline; }
+
+/* MEDIA QUERY MOVIL */
+@media (max-width: 768px) {
+    body, html { overflow-y: auto; }
+    .panel_izquierdo, .panel_derecho { display: none !important; }
+    .contenedor_principal { display: block; width: 100%; height: 100vh; }
+    .contenido_movil { display: block; background: linear-gradient(180deg, #0b663e 0%, #044328 100%); min-height: 100vh; padding: 40px 24px; color: #ffffff; text-align: center; }
+    .movil_logo_bloque { margin-bottom: 30px; }
+    .movil_icono_alcancia { display: inline-block; background-color: rgba(255, 255, 255, 0.15); color: #ffffff; padding: 12px; border-radius: 16px; margin-bottom: 12px; }
+    .movil_icono_alcancia svg { display: block; }
+    .movil_marca_nombre { font-size: 32px; font-weight: 800; margin-bottom: 4px; }
+    .movil_marca_eslogan { font-size: 14px; color: #a3e635; font-weight: 500; }
+    .movil_ilustracion_circulo { width: 180px; height: 180px; background-color: rgba(255, 255, 255, 0.08); border: 2px solid rgba(255, 255, 255, 0.15); border-radius: 50%; margin: 40px auto; position: relative; display: table; }
+    .circulo_central_bolsa { display: table-cell; vertical-align: middle; font-size: 42px; }
+    .mini_meta { position: absolute; width: 36px; height: 36px; background-color: rgba(255, 255, 255, 0.15); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 10px; line-height: 36px; font-size: 16px; }
+    .posicion_arriba_izquierda { top: -10px; left: -10px; }
+    .posicion_arriba_derecha { top: -10px; right: -10px; }
+    .posicion_abajo_izquierda { bottom: -10px; left: -10px; }
+    .posicion_abajo_derecha { bottom: -10px; right: -10px; }
+    .fila_iconos_internos { position: absolute; bottom: 24px; left: 0; right: 0; font-size: 16px; letter-spacing: 4px; }
+    .movil_textos_bloque { margin-bottom: 40px; }
+    .movil_titulo_secundario { font-size: 24px; font-weight: 700; line-height: 1.2; margin-bottom: 12px; }
+    .movil_descripcion { font-size: 14px; line-height: 1.5; color: #d1fae5; }
+    .movil_acciones_grupo { max-width: 320px; margin: 0 auto; }
+    .boton_movil_blanco, .boton_movil_transparente { width: 100%; display: block; padding: 14px; font-size: 15px; font-weight: 700; border-radius: 14px; cursor: pointer; transition: all 0.2s ease-in-out; margin-bottom: 12px; text-align: center; }
+    .boton_movil_blanco { background-color: #ffffff; color: #044328; border: none; }
+    .boton_movil_blanco:hover { background-color: #e2e8f0; }
+    .boton_movil_transparente { background-color: transparent; color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.4); }
+    .boton_movil_transparente:hover { background-color: rgba(255, 255, 255, 0.1); }
+}

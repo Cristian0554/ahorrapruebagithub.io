@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahorra+ - Iniciar Sesion</title>
+    <link rel="stylesheet" href="sesion.css">
+</head>
+<body>
+
+    <main class="contenedor_principal">
+        
+        <section class="panel_izquierdo">
+            <div class="decoracion_fondo_1"></div>
+            <div class="decoracion_fondo_2"></div>
+            <div class="contenido_marketing">
+                <div class="mini_logo_contenedor">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    <span class="mini_logo_texto">Ahorra+</span>
+                </div>
+                <h1 class="titulo_principal">Tu salud <br>financiera te <br><span class="resaltado_verde">espera.</span></h1>
+                <p class="descripcion_principal">Mas de 50,000 personas ya controlan sus finanzas con Ahorra+. Unete y empieza a ahorrar hoy.</p>
+                <div class="lista_beneficios">
+                    <div class="beneficio_item">✅ Metas de ahorro personalizadas</div>
+                    <div class="beneficio_item">✅ Estadisticas en tiempo real</div>
+                    <div class="beneficio_item">✅ Alertas inteligentes de gastos</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel_derecho">
+            <div class="cabecera_movil_verde">
+                <button class="boton_regresar_movil" onclick="window.location.href='bienvenido.html'">←</button>
+                <h2 class="movil_titulo_formulario">Bienvenida de vuelta 👋</h2>
+                <p class="movil_subtitulo_formulario">Inicia sesion en tu cuenta</p>
+            </div>
+
+            <div class="contenido_formulario">
+                <div class="cabecera_formulario_escritorio">
+                    <h2 class="titulo_autenticacion">Iniciar sesion</h2>
+                    <p class="subtitulo_autenticacion">Bienvenida de vuelta 👋</p>
+                </div>
+
+                <div class="formulario_bloque">
+                    <div class="campo_grupo">
+                        <label class="campo_etiqueta">Correo electronico</label>
+                        <div class="input_icono_contenedor">
+                            <span class="input_icono">👤</span>
+                            <input type="email" id="entrada_correo" class="input_control" placeholder="sofia.martinez@email.com">
+                        </div>
+                        <span id="error_correo" class="mensaje_error_texto"></span>
+                    </div>
+
+                    <div class="campo_grupo">
+                        <label class="campo_etiqueta">Contraseña</label>
+                        <div class="input_icono_contenedor">
+                            <span class="input_icono">🔒</span>
+                            <input type="password" id="entrada_contrasena" class="input_control" placeholder="••••••••">
+                        </div>
+                        <span id="error_contrasena" class="mensaje_error_texto"></span>
+                    </div>
+
+                    <div class="opciones_adicionales_formulario">
+                        <label class="opcion_recordar"><input type="checkbox"> Recordarme</label>
+                        <a href="#" class="enlace_olvido">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    <button id="boton_autenticar_sistema" class="boton_enviar_formulario">Iniciar sesion</button>
+                </div>
+                <div class="divisor_contenedor"><span class="divisor_texto">O continua con</span></div>
+                <div class="grupo_botones_sociales">
+                    <button class="boton_social">Google</button>
+                    <button class="boton_social">Apple</button>
+                </div>
+                <p class="enlace_registro_pie">¿No tienes cuenta? <a href="crear.html" class="resaltado_registro">Registrate gratis</a></p>
+            </div>
+        </section>
+
+    </main>
+    <script src="sesion.js"></script>
+</body>
+</html>

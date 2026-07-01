@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahorra+ - Crear Cuenta</title>
+    <link rel="stylesheet" href="crear.css">
+</head>
+<body>
+
+    <main class="contenedor_principal">
+        
+        <section class="panel_izquierdo">
+            <div class="decoracion_fondo_1"></div>
+            <div class="decoracion_fondo_2"></div>
+            <div class="contenido_marketing">
+                <div class="mini_logo_contenedor">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    <span class="mini_logo_texto">Ahorra+</span>
+                </div>
+                <h1 class="titulo_principal">Comienza tu <br>viaje del <br><span class="resaltado_verde">ahorro.</span></h1>
+                <p class="descripcion_principal">Crea tu cuenta en menos de un minuto y toma el control absoluto de tus finanzas personales desde hoy.</p>
+            </div>
+        </section>
+
+        <section class="panel_derecho">
+            <div class="cabecera_movil_verde">
+                <button id="boton_regresar_bienvenido" class="boton_regresar_movil">←</button>
+                <h2 class="movil_titulo_formulario">Crea tu cuenta ✨</h2>
+                <p class="movil_subtitulo_formulario">Empieza a ahorrar desde hoy</p>
+            </div>
+
+            <div class="contenido_formulario">
+                <div class="cabecera_formulario_escritorio">
+                    <h2 class="titulo_autenticacion">Crea tu cuenta ✨</h2>
+                    <p class="subtitulo_autenticacion">Empieza a ahorrar desde hoy</p>
+                </div>
+
+                <div class="formulario_bloque">
+                    <div class="campo_grupo">
+                        <label class="campo_etiqueta">Nombre completo</label>
+                        <div class="input_icono_contenedor">
+                            <span class="input_icono">👤</span>
+                            <input type="text" id="entrada_nombre" class="input_control" placeholder="Sofia Martinez">
+                        </div>
+                        <span id="error_nombre" class="mensaje_error_texto"></span>
+                    </div>
+
+                    <div class="campo_grupo">
+                        <label class="campo_etiqueta">Correo electronico</label>
+                        <div class="input_icono_contenedor">
+                            <span class="input_icono">✉️</span>
+                            <input type="email" id="entrada_correo" class="input_control" placeholder="sofia@email.com">
+                        </div>
+                        <span id="error_correo" class="mensaje_error_texto"></span>
+                    </div>
+
+                    <div class="campo_grupo">
+                        <label class="campo_etiqueta">Contraseña</label>
+                        <div class="input_icono_contenedor">
+                            <span class="input_icono">🔒</span>
+                            <input type="password" id="entrada_contrasena" class="input_control" placeholder="Min. 8 caracteres">
+                        </div>
+                        <span id="error_contrasena" class="mensaje_error_texto"></span>
+                    </div>
+
+                    <div class="campo_grupo">
+                        <label class="campo_etiqueta">Confirmar contraseña</label>
+                        <div class="input_icono_contenedor">
+                            <span class="input_icono">🛡️</span>
+                            <input type="password" id="entrada_confirmar" class="input_control" placeholder="Repite tu contraseña">
+                        </div>
+                        <span id="error_confirmar" class="mensaje_error_texto"></span>
+                    </div>
+
+                    <div class="opciones_adicionales_formulario">
+                        <label class="opcion_recordar">
+                            <input type="checkbox" id="aceptar_terminos"> Acepto los Terminos y Condiciones
+                        </label>
+                    </div>
+
+                    <button id="boton_registrar_sistema" class="boton_enviar_formulario">Crear cuenta</button>
+                </div>
+                <p class="enlace_registro_pie">¿Ya tienes cuenta? <a href="sesion.html" class="resaltado_registro">Inicia sesion</a></p>
+            </div>
+        </section>
+
+    </main>
+    <script src="crear.js"></script>
+</body>
+</html>

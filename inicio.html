@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahorra+ - Inicio</title>
+    <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+
+    <div class="contenedor_dashboard">
+
+        <aside class="barra_lateral">
+            <div class="logotipo_contenedor">
+                <div class="icono_alcancia">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                </div>
+                <div class="texto_logo_bloque">
+                    <span class="marca_nombre">Ahorra+</span>
+                    <span class="marca_plan">Pro Plan</span>
+                </div>
+            </div>
+
+            <div class="usuario_perfil_tarjeta">
+                <div id="avatar_lateral" class="usuario_avatar">--</div>
+                <div class="usuario_info">
+                    <span id="nombre_lateral" class="usuario_nombre">Cargando...</span>
+                    <span id="correo_lateral" class="usuario_correo">...</span>
+                </div>
+            </div>
+
+            <nav class="menu_navegacion">
+                <span class="menu_seccion_titulo">MENU</span>
+                <a href="#" class="opcion_menu activa">🏠 Dashboard</a>
+                <a href="#" class="opcion_menu">🎯 Mis Metas</a>
+                <a href="#" class="opcion_menu">📊 Estadisticas</a>
+                <a href="#" class="opcion_menu">👤 Perfil</a>
+            </nav>
+
+            <div class="menu_inferior">
+                <a href="#" class="opcion_menu">⚙️ Configuracion</a>
+                <a href="#" id="boton_cerrar_sesion" class="opcion_menu logout">🚪 Cerrar sesion</a>
+            </div>
+        </aside>
+
+        <main class="contenido_dashboard">
+            
+            <header class="cabecera_movil_verde">
+                <div class="movil_usuario_cabecera">
+                    <div>
+                        <p class="movil_saludo_texto">Buenos dias, 👋</p>
+                        <h2 id="nombre_movil_saludo" class="movil_usuario_titulo">Usuario</h2>
+                    </div>
+                    <div class="movil_iconos_grupo">
+                        <button class="movil_boton_notificacion">🔔</button>
+                        <div id="avatar_movil" class="movil_avatar_circulo">--</div>
+                    </div>
+                </div>
+
+                <div class="movil_tarjeta_balance">
+                    <span class="movil_balance_etiqueta">BALANCE TOTAL</span>
+                    <h3 id="balance_valor_movil" class="movil_balance_monto">$0.00</h3>
+                    <div class="movil_balance_detalles">
+                        <div class="movil_detalle_item"><span class="punto_verde_mini">●</span> Ingresos: <strong id="movil_ingresos_texto">$0.00</strong></div>
+                        <div class="movil_detalle_item"><span class="punto_rojo_mini">●</span> Gastos: <strong id="movil_gastos_texto">$0.00</strong></div>
+                    </div>
+                </div>
+            </header>
+
+            <header class="cabecera_escritorio">
+                <div class="saludo_bloque">
+                    <h1 id="nombre_escritorio_saludo" class="saludo_titulo">Buenos dias, ... 👋</h1>
+                    <span class="saludo_fecha">Martes, 24 de junio de 2026</span>
+                </div>
+                <div class="acciones_cabecera">
+                    <div class="buscador_contenedor"><input type="text" class="buscador_input" placeholder="Buscar..."></div>
+                    <button class="boton_accion_cabecera">🔔</button>
+                    <div id="avatar_escritorio" class="usuario_avatar_minimo">--</div>
+                </div>
+            </header>
+
+            <section class="fila_resumen_tarjetas">
+                <div class="tarjeta_metrica"><span class="metrica_etiqueta">Balance Total</span><h2 id="balance_valor_pc" class="metrica_valor">$0.00</h2></div>
+                <div class="tarjeta_metrica"><span class="metrica_etiqueta">Ingresos (Jun)</span><h2 id="ingresos_valor_pc" class="metrica_valor">$0.00</h2></div>
+                <div class="tarjeta_metrica"><span class="metrica_etiqueta">Gastos (Jun)</span><h2 id="gastos_valor_pc" class="metrica_valor">$0.00</h2></div>
+                <div class="tarjeta_metrica"><span class="metrica_etiqueta">Tasa de ahorro</span><h2 id="tasa_valor_pc" class="metrica_valor">0%</h2></div>
+            </section>
+
+            <section class="seccion_intermedia_flexible">
+                <div class="tarjeta_progreso_general">
+                    <div class="progreso_cabecera_info">
+                        <span class="progreso_titulo">PROGRESO DE AHORRO</span>
+                        <span id="porcentaje_progreso_texto" class="progreso_porcentaje_resumen">0% del objetivo</span>
+                    </div>
+                    <div class="barra_progreso_fondo"><div id="barra_progreso_dinamica" class="barra_progreso_lleno"></div></div>
+                    <div class="progreso_valores_pies"><span id="ahorrado_monto_movil">$0 ahorrados</span><span id="meta_monto_movil">Meta: $0</span></div>
+                </div>
+
+                <div class="movil_acciones_rapidas">
+                    <h4 class="seccion_subtitulo_movil">ACCIONES RAPIDAS</h4>
+                    <div class="movil_grid_botones">
+                        <button class="btn_accion_rapida">📥 Ingreso</button>
+                        <button class="btn_accion_rapida">📤 Gasto</button>
+                        <button class="btn_accion_rapida">🎯 Nueva meta</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion_metas_graficos">
+                <div class="tarjeta_panel_interno">
+                    <h3 class="panel_titulo_interno">Metas activas</h3>
+                    <div class="meta_progreso_contenedor">
+                        <div class="meta_datos_texto"><span>🏖️ Vacaciones</span><span id="texto_porcentaje_meta1">0%</span></div>
+                        <div class="barra_progreso_fondo"><div id="barra_meta_1" class="barra_progreso_lleno color_meta_azul"></div></div>
+                    </div>
+                    <div class="meta_progreso_contenedor">
+                        <div class="meta_datos_texto"><span>🛡️ Fondo de emergencia</span><span id="texto_porcentaje_meta2">0%</span></div>
+                        <div class="barra_progreso_fondo"><div id="barra_meta_2" class="barra_progreso_lleno color_meta_verde"></div></div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    <script src="inicio.js"></script>
+</body>
+</html>
